@@ -1,0 +1,6 @@
+{
+  "board": [[null,null,null],[null,null,null],[null,null,null]],
+  "currentPlayer": "X",
+  "winner": null,
+  "isDraw": false
+}
